@@ -14,4 +14,5 @@ This wiki contains guides to help you get the most out of your Raspberry Pi. The
 
 ## Additional Guides
 
-* SSH Guide-For the power users who want to forgo the remote desktop and just use the command line.
+* [SSH Guide](https://github.com/cps-vip/raspi/wiki/Using-SSH-to-Access-the-Pi-(Advanced))--For the power users who want to forgo the remote desktop and just use the command line.
+* [The Pi's password]()--Convenient reference if you've forgotten the default password of the Pi. Also contains a guide on how to change the Pi's password.
