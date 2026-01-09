@@ -21,6 +21,28 @@ This page details how to setup the network on your Mac or Windows machine to all
 8. At the top of the box, toggle on the Internet Sharing.
 9. Finish by clicking OK.
 
+## Linux
+
+This guide assumes your distro is using Network Manager.
+
+1. Connect to the Pi's ethernet port.
+2. Open a terminal.
+3. Get the name of the connection (e.g. "Wired connection 1") using `nmcli connection show`
+
+    a. If you have multiple ethernet connections it might not be clear which connection is for the Pi. In this case it helps to run `nmcli connection show` again with the Pi unplugged and see which connection no longer appears green.
+
+4. Modify the connection w/ the following commands:
+
+```bash
+export PI_CONN "<connection-name>"
+
+sudo nmcli connection modify $PI_CONN \
+  ipv4.method shared \
+  ipv4.addresses 192.168.2.1/24
+sudo nmcli connection $PI_CONN down
+sudo nmcli connection $PI_CONN up
+```
+
 ## Testing
 
 To test that these steps were successful, open up a terminal and enter the following command:
