@@ -119,7 +119,7 @@ becomes this
 ssh cps_pi
 ```
 
-This step is completely optional, as it really only saves a handful of keystrokes, but it highly recommended if you are planning on editing files on the Pi using VS Code (see below).
+This step is completely optional, as it really only saves a handful of keystrokes, but those keystrokes can get pretty burdensome after 100 SSH sessions.
 
 ## Editing files over SSH
 
@@ -141,7 +141,15 @@ Here's how to get SSH w/ VS Code up and running:
 
 1. [Download](https://code.visualstudio.com/download) and install VS Code.
 2. [Install the "Remote - SSH" extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh)
-3. 
+3. Click on the remote explorer icon in the sidebar:
+
+<img src="https://code.visualstudio.com/assets/blogs/2019/07/25/remote-on-activity-bar.png" alt="drawing" width="200"/>
+
+4. If you've set up an SSH config file, the Pi's connection will appear in this window automatically. 
+Alternatively you can add it manually with the plus button at the top of the remote explorer window.
+5. Click on the + window icon next to the Pi's name to open up a remote VS Code session.
+
+<img src="https://code.visualstudio.com/assets/docs/remote/ssh/ssh-explorer-connect.png" width=200>
 
 
 ### VS Code alternatives
@@ -151,3 +159,4 @@ VS Code is a (mostly) open-source created by Microsoft that includes a little bi
 * VSCodium--A privacy-focused project that bundles all the open-source features of VSCode while leaving out all of the proprietary stuff. Missing a lot of convenient features like Settings-Sync.
 * Zed--A editor written in Rust that is gaining popularity. Still might be a little rough around the edges compared to VS Code
 * Google's AntiGravity IDE--If you'd rather sell your soul to Google than Microsoft, This Google fork of VS-Code might be for you!
+* Vim/Emacs--They're not for me, but if you decide you want to live that life, more power to you!
