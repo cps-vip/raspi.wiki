@@ -20,9 +20,9 @@ This guide assumes you are using Windows 11.
 8. Double click on the interface the Pi is using and click on "Properties"
 9. Double click on "Internet Protocol Version 4 (TCP/IPv4)" to bring up it's properties.
 10. Make sure "Use the following IP address" is selected and configure the following:
-    1. Set `IP address` to 192.168.2.1
-    2. Set `Subnet mask` to 255.255.255.0
-    3. Leave `Default gateway` unset
+    1. Set "IP address" to `192.168.2.1`
+    2. Set "Subnet mask" to `255.255.255.0`
+    3. Leave "Default gateway" unset
 11. Click Ok to exit out of the interface windows.
 12. Unplug the ethernet cable from your laptop and plug it back in.
 
@@ -31,10 +31,10 @@ This guide assumes you are using Windows 11.
 1. Connect to the Pi's ethernet port via a USB-to-ethernet converter or USB-C dock.
 2. Go to System Settings->Network and click on the ethernet interface (e.g USB 10/100 LAN).
 3. Go to Details->TCP/IP and configure the following:
-    1. Set `Configure IPv4` to "Manually"
-    2. Set `IP address` to 192.168.2.1
-    3. Set `Subnet mask` to 255.255.255.0
-    4. Leave `Router` unset.
+    1. Set "Configure IPv4" to `Manually`
+    2. Set "IP address" to `192.168.2.1`
+    3. Set "Subnet mask" to `255.255.255.0`
+    4. Leave "Router" unset.
 4. Go to System Settings->General->Sharing.
 5. Turn on Internet Sharing.
 6. A window should pop up confirming that you want to turn on internet sharing. Hit "Configure".
@@ -65,7 +65,7 @@ sudo nmcli connection up "${PI_CONN}"
 
 5. Unplug the ethernet cable from your laptop and plug it back in.
 
-## Testing
+# Testing
 
 To test that these steps were successful, open up a terminal and enter the following command:
 
@@ -77,7 +77,7 @@ It may ask for if you are sure you want to continue connecting. Type "yes" and h
 
 Next, it should ask for a password. The default password for the pi is `cpsvip42`. After entering the password the terminal should print a ping response every second. If the command hangs or prints an error message, see the troubleshooting tips below.
 
-### Troubleshooting
+## Troubleshooting
 
 If the command never asks for a password but instead hangs and eventually prints the error `ssh: connect to host 192.168.2.2 port 22: Network is unreachable` that probably means you did something wrong in setting up the interface (steps 8-10 for Windows and step 3 for Mac).
 
