@@ -89,6 +89,12 @@ Next, it should ask for a password. The default password for the pi is `cpsvip42
 
 ### Troubleshooting
 
-If the command never asks for a password but instead hangs and eventually prints the error `ssh: connect to host 192.168.2.2 port 22: Network is unreachable` that probably means you did something wrong in setting up the interface (step 3 for MacOS).
+If the command never asks for a password but instead hangs and eventually prints the error `ssh: connect to host 192.168.2.2 port 22: Network is unreachable` that probably means you did something wrong in setting up the interface (steps 8-10 for Windows and step 3 for Mac).
 
-If you put in the password, but it still hangs and eventually prints the error `ping: google.com: Temporary failure in name resolution` that probably means you did something wrong when setting up network sharing.
+If you put in the password, but it still hangs and eventually prints the error `ping: google.com: Temporary failure in name resolution` that probably means you did something wrong when setting up network sharing (step 4-6 for Windows and steps 4-8 for Mac).
+
+If the test still doesn't work, try the following:
+
+* Make sure the ethernet connection is properly connected to both your laptop and the Pi. This can be checked by seeing if both lights are lit or blinking on the ethernet port on the Pi.
+* Make sure to unplug and replug the ethernet port into your laptop whenever you change your internet or interface settings.
+* Restarting your computer, as cliche as it is, is always good step in troubleshooting.
