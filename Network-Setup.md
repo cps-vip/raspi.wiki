@@ -47,7 +47,7 @@ sudo nmcli connection up "${PI_CONN}"
 
 To test that these steps were successful, open up a terminal and enter the following command:
 
-```
+```bash
 ssh pi@192.168.2.2 "ping google.com"
 ```
 
