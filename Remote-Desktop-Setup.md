@@ -14,7 +14,7 @@ This guide assumes you are using Windows 11.
     b. Password: `cpsvip42`
 5. Hit OK to complete connection
 
-#### Notes:
+**Notes:**
 * TigerVNC can also be used to connect to the Pi's VNC server.
 
 ## Mac (VNC)
@@ -29,7 +29,7 @@ This guide assumes you are using Windows 11.
     i. A false error box might appear the first time you try to connect. You can ignore it. However, if the fingerprint dialog box doesn't appear there's a problem with your connection to the Pi.
 5. Enter the Pi's password: `cpsvip42`.
 
-#### Notes:
+**Notes:**
 * MacOS has a native app called "Screen Sharing" that supports VNC connections. However, if you use this app copy and paste will not work between the Pi and the host machine.
 * [The Windows App](https://apps.apple.com/us/app/windows-app/id1295203466?mt=12) can be used to connect to the Pi's XRDP server. Setup is a little more complicated but RDP has some nice features like automatic resolution that VNC does not support.
 
@@ -40,7 +40,7 @@ This guide assumes you are using Windows 11.
 3. A dialog box will appear about the server's fingerprint (`ec-5e-2b-fc-d9-4c-7a-08`). Click "Yes".
 4. Enter the Pi's password: `cpsvip42`.
 
-#### Notes:
+**Notes:**
 * Remmina can be used to connect to the Pi's XRDP server.
 
 
