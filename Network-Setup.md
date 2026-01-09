@@ -15,19 +15,33 @@ This guide assumes you are using Windows 11.
     a. If you can't find the interface, unplug the ethernet cable from your laptop and plug it back in to see which one disappears and comes back.
 
 4. Double click on the interface currently connected to the internet (e.g. Wi-Fi).
-5. Go to Properties->Sharing and 
+5. Go to Properties->Sharing, and click the box next to "Allow other network users to connect through this computer's Internet connection"
+6. Select the Ethernet interface the Pi is using and hit "OK".
 
+    a. If a box comes up hit about setting the IP address ignore it and press "Yes".
 
+7. Close out of the interface's status window.
+8. Double click on the interface the Pi is using and click on "Properties"
+9. Double click on "Internet Protocol Version 4 (TCP/IPv4)" to bring up it's properties.
+10. Make sure "Use the following IP address" is selected and configure the following:
+
+    a. Set `IP address` to 192.168.2.1
+    b. Set `Subnet mask` to 255.255.255.0
+    c. Leave `Default gateway` unset
+
+11. Click Ok to exit out of the interface windows.
+12. Unplug the ethernet cable from your laptop and plug it back in.
 
 ## Mac
 
 1. Connect to the Pi's ethernet port via a USB-to-ethernet converter or USB-C dock.
-2. Go to System Settings->Network and click on the ethernet interface (e.g `USB 10/100 LAN`).
+2. Go to System Settings->Network and click on the ethernet interface (e.g USB 10/100 LAN).
 3. Go to Details->TCP/IP and configure the following:
 
     a. Set `Configure IPv4` to "Manually"
     b. Set `IP address` to 192.168.2.1
     b. Set `Subnet mask` to 255.255.255.0
+    c. Leave `Router` unset.
 
 4. Go to System Settings->General->Sharing.
 5. Turn on Internet Sharing.
@@ -35,6 +49,7 @@ This guide assumes you are using Windows 11.
 7. A list of network interfaces should pop up. Find the one from step 2 and toggle it on. 
 8. At the top of the box, toggle on the Internet Sharing.
 9. Finish by clicking OK.
+10. Unplug the ethernet cable from your laptop and plug it back in.
 
 ## Linux
 
@@ -58,6 +73,8 @@ sudo nmcli connection down "${PI_CONN}"
 sudo nmcli connection up "${PI_CONN}"
 ```
 
+5. Unplug the ethernet cable from your laptop and plug it back in.
+
 ## Testing
 
 To test that these steps were successful, open up a terminal and enter the following command:
@@ -68,11 +85,9 @@ ssh pi@192.168.2.2 "ping google.com"
 
 It may ask for if you are sure you want to continue connecting. Type "yes" and hit enter.
 
-Next, it should ask for a password. The default password for the pi is `cpsvip42`. After entering the password the terminal should print a ping response every second. If the command hangs or prints an error message, see some troubleshooting tips below.
+Next, it should ask for a password. The default password for the pi is `cpsvip42`. After entering the password the terminal should print a ping response every second. If the command hangs or prints an error message, see the troubleshooting tips below.
 
-### Troubleshooting 
-
-A lot of times the connection has to be reset before all the settings work. So before you start troubleshooting, unplug the ethernet cord/adapter from your laptop and plug it again, then try the above test again try again.
+### Troubleshooting
 
 If the command never asks for a password but instead hangs and eventually prints the error `ssh: connect to host 192.168.2.2 port 22: Network is unreachable` that probably means you did something wrong in setting up the interface (step 3 for MacOS).
 
