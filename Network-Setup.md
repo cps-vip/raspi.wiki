@@ -34,13 +34,13 @@ This guide assumes your distro is using Network Manager.
 4. Modify the connection w/ the following commands:
 
 ```bash
-export PI_CONN "<connection-name>"
+export PI_CONN="<connection-name>"
 
-sudo nmcli connection modify $PI_CONN \
+sudo nmcli connection modify "${PI_CONN}" \
   ipv4.method shared \
   ipv4.addresses 192.168.2.1/24
-sudo nmcli connection $PI_CONN down
-sudo nmcli connection $PI_CONN up
+sudo nmcli connection down "${PI_CONN}"
+sudo nmcli connection up "${PI_CONN}"
 ```
 
 ## Testing
