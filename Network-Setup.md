@@ -8,27 +8,21 @@ This guide assumes you are using Windows 11.
 
 1. Connect to the Pi's ethernet port.
 2. Open the Network manager.
-    a. Press Win + R
-    b. Type `ncpa.cpl` and press enter.
+    1. Press Win + R
+    2. Type `ncpa.cpl` and press enter.
 3. Find the ethernet interface for the Pi.
-
-    a. If you can't find the interface, unplug the ethernet cable from your laptop and plug it back in to see which one disappears and comes back.
-
+    2. If you can't find the interface, unplug the ethernet cable from your laptop and plug it back in to see which one disappears and comes back.
 4. Double click on the interface currently connected to the internet (e.g. Wi-Fi).
 5. Go to Properties->Sharing, and click the box next to "Allow other network users to connect through this computer's Internet connection"
 6. Select the Ethernet interface the Pi is using and hit "OK".
-
-    a. If a box comes up hit about setting the IP address ignore it and press "Yes".
-
+    1. If a box comes up hit about setting the IP address ignore it and press "Yes".
 7. Close out of the interface's status window.
 8. Double click on the interface the Pi is using and click on "Properties"
 9. Double click on "Internet Protocol Version 4 (TCP/IPv4)" to bring up it's properties.
 10. Make sure "Use the following IP address" is selected and configure the following:
-
-    a. Set `IP address` to 192.168.2.1
-    b. Set `Subnet mask` to 255.255.255.0
-    c. Leave `Default gateway` unset
-
+    1. Set `IP address` to 192.168.2.1
+    2. Set `Subnet mask` to 255.255.255.0
+    3. Leave `Default gateway` unset
 11. Click Ok to exit out of the interface windows.
 12. Unplug the ethernet cable from your laptop and plug it back in.
 
@@ -37,12 +31,10 @@ This guide assumes you are using Windows 11.
 1. Connect to the Pi's ethernet port via a USB-to-ethernet converter or USB-C dock.
 2. Go to System Settings->Network and click on the ethernet interface (e.g USB 10/100 LAN).
 3. Go to Details->TCP/IP and configure the following:
-
-    a. Set `Configure IPv4` to "Manually"
-    b. Set `IP address` to 192.168.2.1
-    b. Set `Subnet mask` to 255.255.255.0
-    c. Leave `Router` unset.
-
+    1. Set `Configure IPv4` to "Manually"
+    2. Set `IP address` to 192.168.2.1
+    3. Set `Subnet mask` to 255.255.255.0
+    4. Leave `Router` unset.
 4. Go to System Settings->General->Sharing.
 5. Turn on Internet Sharing.
 6. A window should pop up confirming that you want to turn on internet sharing. Hit "Configure".
@@ -58,9 +50,7 @@ This guide assumes your distro is using Network Manager.
 1. Connect to the Pi's ethernet port.
 2. Open a terminal.
 3. Get the name of the connection (e.g. "Wired connection 1") using `nmcli connection show`
-
-    a. If you have multiple ethernet connections it might not be clear which connection is for the Pi. In this case it helps to run `nmcli connection show` again with the Pi unplugged and see which connection no longer appears green.
-
+    1. If you have multiple ethernet connections it might not be clear which connection is for the Pi. In this case it helps to run `nmcli connection show` again with the Pi unplugged and see which connection no longer appears green.
 4. Modify the connection w/ the following commands:
 
 ```bash
