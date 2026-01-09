@@ -4,6 +4,21 @@ This page details how to setup the network on your Mac or Windows machine to all
 
 ## Windows
 
+This guide assumes you are using Windows 11.
+
+1. Connect to the Pi's ethernet port.
+2. Open the Network manager.
+    a. Press Win + R
+    b. Type `ncpa.cpl` and press enter.
+3. Find the ethernet interface for the Pi.
+
+    a. If you can't find the interface, unplug the ethernet cable from your laptop and plug it back in to see which one disappears and comes back.
+
+4. Double click on the interface currently connected to the internet (e.g. Wi-Fi).
+5. Go to Properties->Sharing and 
+
+
+
 ## Mac
 
 1. Connect to the Pi's ethernet port via a USB-to-ethernet converter or USB-C dock.
@@ -51,9 +66,13 @@ To test that these steps were successful, open up a terminal and enter the follo
 ssh pi@192.168.2.2 "ping google.com"
 ```
 
-It should ask for a password. The default password for the pi is `cpsvip42`. After entering the password the terminal should print a ping response every second.
+It may ask for if you are sure you want to continue connecting. Type "yes" and hit enter.
+
+Next, it should ask for a password. The default password for the pi is `cpsvip42`. After entering the password the terminal should print a ping response every second. If the command hangs or prints an error message, see some troubleshooting tips below.
 
 ### Troubleshooting 
+
+A lot of times the connection has to be reset before all the settings work. So before you start troubleshooting, unplug the ethernet cord/adapter from your laptop and plug it again, then try the above test again try again.
 
 If the command never asks for a password but instead hangs and eventually prints the error `ssh: connect to host 192.168.2.2 port 22: Network is unreachable` that probably means you did something wrong in setting up the interface (step 3 for MacOS).
 
