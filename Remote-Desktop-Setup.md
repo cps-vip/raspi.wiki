@@ -8,7 +8,8 @@ noVNC is a VNC server that can be conveniently accessed in your web browser.
 1. With the Pi hooked up via ethernet, go to [https://192.168.2.2/vnc.html]()
 2. The server is using a [self-signed certificate](https://en.wikipedia.org/wiki/Self-signed_certificate), which most browsers will warn you about. Proceed passed this warning.
 3. Hit the "Connect" box.
-4. Put in the Pi's password: `cpsvip42`
+4. If a warning "Server Identity" warning pops up, hit "approve"
+5. Put in the Pi's password: `cpsvip42`
 
 ## Windows (RDP)
 
