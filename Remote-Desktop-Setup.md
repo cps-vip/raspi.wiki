@@ -2,6 +2,14 @@
 
 Once you got the Pi's network setup, you can try to remote into the Pi's desktop to use things like text editors and interact with GUI programs.
 
+## noVNC (All OS's)
+noVNC is a VNC server that can be conveniently accessed in your web browser. 
+
+1. With the Pi hooked up via ethernet, go to [https://192.168.2.2/vnc.html]()
+2. The server is using a [self-signed certificate](https://en.wikipedia.org/wiki/Self-signed_certificate), which most browsers will warn you about. Proceed passed this warning.
+3. Hit the "Connect" box.
+4. Put in the Pi's password: `cpsvip42`
+
 ## Windows (RDP)
 
 This guide assumes you are using Windows 11.
