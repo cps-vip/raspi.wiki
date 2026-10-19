@@ -70,7 +70,7 @@ sudo nmcli connection up "${PI_CONN}"
 To test that these steps were successful, open up a terminal and enter the following command:
 
 ```bash
-ssh pi@192.168.2.2 "ping google.com"
+ssh pi@192.168.2.2 "ping -n 5 google.com"
 ```
 
 It may ask for if you are sure you want to continue connecting. Type "yes" and hit enter.
